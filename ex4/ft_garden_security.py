@@ -49,18 +49,23 @@ class Plant:
         return None
 
 
-print("=== Garden Security System ===")
-plant = Plant("Rose")
-plant.set_height(15.0)
-plant.set_age(10)
-print("Current state: ", end="")
-plant.get_info()
-print()
-plant.set_height(25.0)
-plant.set_age(30)
-print()
-plant.set_height(-5.0)
-plant.set_age(-5)
-print()
-print("Current state: ", end="")
-plant.get_info()
+def main():
+    print("=== Garden Security System ===")
+    plant = Plant("Rose")
+    plant.set_height(15.0)
+    plant.set_age(10)
+    print("Current state: ", end="")
+    plant.get_info()
+    print()
+    plant.set_height(25.0)
+    plant.set_age(30)
+    print()
+    plant.set_height(-5.0)
+    plant.set_age(-5)
+    print()
+    print("Current state: ", end="")
+    plant.get_info()
+
+
+if __name__ == "__main__":
+    main()
