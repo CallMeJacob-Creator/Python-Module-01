@@ -43,7 +43,8 @@ class Tree(Plant):
 
     def produce_shade(self) -> None:
         print(f"Tree {self._name} produces shade that is "
-              f"{self._height:.1f}cm long and {self.trunk_diameter:.1f}cm wide")
+              f"{self._height:.1f}cm long and "
+              f"{self.trunk_diameter:.1f}cm wide")
 
     def show(self) -> None:
         super().show()
@@ -71,6 +72,7 @@ class Vegetable(Plant):
         print(f"Harvest season is {self.harvest_season}")
         print(f"Nutritional value is {self.nutritional_value}")
 
+
 def main() -> None:
     flower = Flower("Rose", 15.0, 10, "red")
     tree = Tree("Oak", 200.0, 365, 5.0)
@@ -83,7 +85,7 @@ def main() -> None:
     flower.bloom()
     flower.show()
     print()
-    
+
     print("=== Tree")
     tree.show()
     print("How much shade does it produce?")
@@ -92,7 +94,7 @@ def main() -> None:
 
     print("===Vegetable")
     vegetable.show()
-    print(f"The Tomato will age 10 days")
+    print("The Tomato will age 10 days")
     vegetable.grow()
     vegetable.age(10)
     vegetable.show()
